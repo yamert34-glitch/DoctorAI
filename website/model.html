@@ -34,9 +34,10 @@
           <div class="section-label"><span>04</span> MODEL DEVELOPMENT</div>
           <h1>Teaching a small model<br />to <em>answer carefully.</em></h1>
           <p>
-            Doctor AI runs a 0.5-billion-parameter Qwen model that we adapted ourselves. This page
-            records what we trained it on, every model file we produced, and how each version scored
-            on the same test suite.
+            The Raspberry Pi launcher uses an experimental, locally run 0.5-billion-parameter Qwen
+            model that we adapted ourselves; the general command-line default is the untuned base
+            model. This page records our Qwen fine-tuning experiments and how five Qwen model files
+            scored on the same synthetic test suite.
           </p>
         </div>
       </section>
@@ -113,7 +114,7 @@
 
       <section class="model-band section-pad" aria-labelledby="files-title">
         <div class="section-wrap">
-          <div class="section-label"><span>02</span> EVERY MODEL FILE</div>
+          <div class="section-label"><span>02</span> QWEN MODEL FILES</div>
           <div class="technology-heading">
             <h2 id="files-title">Five files,<br /><em>one lineage.</em></h2>
             <p>
@@ -302,7 +303,7 @@
             <div><b>Not a clinical study</b><p>102 synthetic cases written by the team. No patients, no clinicians, no external validation set.</p></div>
             <div><b>Rubric, not truth</b><p>A pass means the routing, format, citation, and safety rules held. It does not mean the assessment is medically correct.</p></div>
             <div><b>Grounding is still weak</b><p>Even the best file named the expected condition in its evidence only about half the time. Citation validity is not entailment.</p></div>
-            <div><b>Mac measurements</b><p>All timings come from one Apple Silicon laptop. The Raspberry Pi build has not been benchmarked.</p></div>
+            <div><b>Separate Pi benchmark</b><p>The Qwen comparison above was measured on one Apple Silicon laptop. A separate run covered nine models on a Raspberry Pi; those scores are not clinical accuracy, and the timings are device-specific.</p></div>
           </div>
         </div>
       </section>
